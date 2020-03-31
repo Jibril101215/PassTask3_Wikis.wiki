@@ -2,7 +2,7 @@
 
 ***
 
-Game Title: Battelship
+Game Title: Battelship (https://www.kiloo.com/en/battleships-armada/)
 
 Team members: 
 # Jibril Saleem, 101215106
