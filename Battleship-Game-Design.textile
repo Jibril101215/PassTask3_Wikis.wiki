@@ -12,7 +12,7 @@ Team members:
 # Simon Jingga anak Stephen Jenang, 101214970
 
 *2. Overview of the Gameplay*
-* *Story:* The player battle against the enemy (computer) in destroying all opponent's ships with rockets. The player has to guess the enemy's ships coordinates as he or she cannot see the exact location of the enemy's ships. The first one to guess all the opponent's ships location correctly wins.
+* *Story:* The player battle against the enemy (computer) in destroying all opponent's ships with rockets. The player and enemy has to guess the opponent's ships coordinates as they cannot see the exact location of the opponent's ships. The first one to guess all the opponent's ships location correctly wins.
 * *Target Platform:* Web browser (PC).
 * *Visual Style:* Cartoonish and colourful.
 * *Audio Style:* Loud, Ominous, Adrenaline rush
