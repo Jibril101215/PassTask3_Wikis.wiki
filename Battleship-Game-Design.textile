@@ -12,10 +12,14 @@ Team members:
 # Simon Jingga anak Stephen Jenang, 101214970
 
 *2. Overview of the Gameplay*
-* *Story:* Before the game begins, the players randomly place 5 ships (of different sizes) on the grid given. When the game starts, at each turn, the player has 3 guesses (represented as rockets) to guest the coordinates of the enemy's ships. The enemy will do the same. If the player manages to guest the all the enemy's ships' coordinates correctly, the player wins and vice versa.
+* *Story:* The player battle against the enemy (computer) in destroying all opponent's ships with rockets. The player has to guess the enemy's ships coordinates as he or she cannot see the exact location of the enemy's ships. The first one to guess all the opponent's ships location correctly wins.
 * *Target Platform:* Web browser (PC).
 * *Visual Style:* Cartoonish and colourful.
 * *Audio Style:* Loud, Ominous, Adrenaline rush
+
+*3. Game Screens and Flow*
+
+*4. User Interface
 
 *5. Gameplay*
 
