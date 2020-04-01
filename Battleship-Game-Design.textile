@@ -1,13 +1,21 @@
-*1. Team and Title Details*
+Battleship Game Design
 
 ***
 
-Game Title: Battelship (https://www.kiloo.com/en/battleships-armada/)
+*1. Team and Title Details*
+
+Game Title: Battelships Armada (https://www.kiloo.com/en/battleships-armada/)
 
 Team members: 
 # Jibril Saleem, 101215106
 # Joanna Wong Wei Jen, 101216565
 # Simon Jingga anak Stephen Jenang, 101214970
+
+*2. Overview of the Gameplay*
+* *Story:* Before the game begins, the players randomly place 5 ships (of different sizes) on the grid given. When the game starts, at each turn, the player has 3 guesses (represented as rockets) to guest the coordinates of the enemy's ships. The enemy will do the same. If the player manages to guest the all the enemy's ships' coordinates correctly, the player wins and vice versa.
+* *Target Platform:* Web browser (PC).
+* *Visual Style:* Cartoonish and colourful.
+* *Audio Style:* Loud, Ominous, Adrenaline rush
 
 *5. Gameplay*
 
