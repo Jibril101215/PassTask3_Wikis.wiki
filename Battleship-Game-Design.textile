@@ -23,4 +23,20 @@ Team members:
 
 *5. Gameplay*
 
-*6. Assets*
+*6. Assets: *
+
+Sounds
+* Main Menu Music
+* Selection Audio
+* In-Game Music
+* Water-Splashing Audio
+* Battleship Explosion Audio
+
+Images
+* Background Grid
+* Main Menu Image
+* Win Image
+* Lose Image
+* Pause Setting Image
+* Player's Turn Transition Image
+* Opponent's Turn Transition Image
