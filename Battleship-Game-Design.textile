@@ -19,18 +19,28 @@ Team members:
 
 *3. Game Screens and Flow*
 [[images/DP1_PassTask3.png]]
-testing 
 
 
 Screens:
 * Splash screen
+  [[images/SplashScreen.jpg]]
 * Main menu
+  [[images/MainMenu.jpg]]
 * Help screen
+  [[images/HelpScreen.jpg]]
 * Deploy Ships screen
+  [[images/DeployShip.jpg]]
 * Gameplay (In-game screen)
+  [[images/Gameplay(1).jpg]]
+  [[images/Gameplay(2).jpg]]
+  [[images/Gameplay(3).jpg]]
 * Pause screen
+  [[images/PauseScreen.jpg]]
 * Result screen
+  [[images/ResultScreen(1).jpg]]
+  [[images/ResultScreen(2).jpg]]
 * Loading screen
+  [[images/LoadingScreen.jpg]]
 
 
 *4. User Interface*
