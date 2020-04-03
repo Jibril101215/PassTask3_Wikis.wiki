@@ -18,7 +18,9 @@ Team members:
 * *Audio Style:* Loud, Ominous, Adrenaline rush
 
 *3. Game Screens and Flow*
-[[images/DP1 Pass Task 3.png]]
+[[images/SplashScreen.jpg]]
+testing 
+
 
 Screens:
 * Splash screen
