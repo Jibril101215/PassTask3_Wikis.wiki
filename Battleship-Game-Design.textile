@@ -18,8 +18,41 @@ Team members:
 * *Audio Style:* Loud, Ominous, Adrenaline rush
 
 *3. Game Screens and Flow*
+Screens:
+* Splash screen
+* Main menu
+* Help screen
+* Deploy Ships screen
+* Gameplay (In-game screen)
+* Pause screen
+* Result screen
+* Loading screen
+
 
 *4. User Interface*
+* Splash screen
+  The splash screen pops up right after the player clicks on a green Play button. The screen appears only for a few seconds and resembles a typical loading page with an image of ships attacking one another. 
+
+* Main menu
+  The main menu appears immediately after the splash screen. A loud and ominous soundtrack begins playing and "Battleship Armada" (Game title) with a few buttons show up on the screen. Players could select any of the difficulty mode buttons(Easy/ Normal/ Hard) to start the game or select the Help button which will lead them to the Help screen. Players can opt to silent the game sounds by clicking on the Sound button.The selection audio (gun loading sound) is played every single time the player clicks on any button.
+
+* Help screen
+  The background image changes instantaneously that overlooks a coast. This screen reveals the game objectives, deployment and gameplay, which can be viewed by clicking on the left or arrow button. The player can choose to exit the screen by clicking the home icon to return to main menu.
+
+* Deploy Ships screen
+  The player is directed to the Deploy Your Ships screen after selecting any of the difficulty mode in the Main Menu screen. The background image changes to that of a  grid. The player can opt to deploy their ships manually (by clicking any grids and double tapping the targeted ship to rotate it) or have it done automatically for them(click the Auto button).The screen transits to a loading screen which shows  the start of the gameplay. 
+
+* Gameplay (In-game screen)
+  The background grid shows up again but this time with three rocket launchers located at the bottom of the screen. There is a text that reads "Your Turn" to indicate that it is the player's turn to select the grids (noticeably with the avatar profile at the corner of the frame). The text and the avatar image will change alternately according to the turns. The background music gets more intense with an addition of the Sea Wave audio. When a player selects a grid,  a rocket is seen launching into the air and headed to the grid selected. The rocket crashes into targeted grid and a cross is shown if a part of a ship is found, otherwise it sinks. The Rocket Launching audio and Water Splashing audio are played in sequence during this event. Whenever a rocket hits onto a ship, the Battleship Explosion Audio is played. After a player's turn is up, the loading screen appears. The player can choose to pause during the midst of the game and the Pause screen will appear. When all ships of the player or the AI have been destroyed, the game screen is directed to the Result screen.
+
+* Pause screen
+  This screen appears when the player clicks on the icon showing three bars at the left bottom of the game. The surroundings displayed changes to a dark saturated colour except the menu and the buttons displayed. The player can opt to return to main menu by selecting the Resign button or adjust the sound settings through the Sound toggle button.  
+
+* Result screen
+  Depending on who's ships are destroyed first, a text "You lose" or "You won" will be shown on the front of the screen. The image that surrounds the result panel is reduced to a darker brightness except the menu. Players can choose to rematch or return to main menu by clicking on either of the two buttons displayed. If rematch is selected, the player is redirected to the Deploy Your Ships screen and the cycle of the game repeats. Otherwise, the player returns back to the Main Menu screen.
+
+* Loading screen
+  This screen plays a brief animated scene where a metal shutter is shown rolling shut with a text "Your Turn" or "Rival's Turn" to indicate who is playing. The text will change alternately between the two. This screen precedes the player's or AI's turn. The audio played during this screen is the Metal Clunk audio when shutters are rolled shut. 
 
 *5. Gameplay*
 
@@ -48,11 +81,14 @@ Sounds
 * Selection Audio
 * In-Game Music
 * Water-Splashing Audio
+* Sea Waves Audio
+* Rocket Launch Audio
 * Battleship Explosion Audio
 
 Images
 * Background Grid
 * Main Menu Image
+* Help Image
 * Win Image
 * Lose Image
 * Pause Setting Image
