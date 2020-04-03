@@ -77,14 +77,14 @@ Screens:
 ***
 
 How to play Battleship Armada:
-* # * a) Player has to press Play to proceed to the Main Menu.
-* # * b) In the Main Menu, player has to select the difficulty that they want.
-* # * c) The player now has to select the position of each ship by hovering the ships on the grid provided for the intended position and select the tick button. They can double-click on the ship to rotate it's position. (An Auto function is 
-* # * provided to randomly locate all the ship for the player)
-* # * d) The game will begin with the player's turn to attack, and for each round, the player will have 3 missiles to fire on 
-* # * random location of the grid, and vice versa for the opponent.
-* # * e) In the end, if the player manages to destroy all the opponent's ships before the opponent does, the player will win, else the player will lose. 
-* # * f) A pop-out message will appear to inform whether the player wins or loses, and give the player an option to play again.
+*a) Player has to press Play to proceed to the Main Menu.
+*b) In the Main Menu, player has to select the difficulty that they want.
+*c) The player now has to select the position of each ship by hovering the ships on the grid provided for the intended position and select the tick button. They can double-click on the ship to rotate it's position. (An Auto function is 
+provided to randomly locate all the ship for the player)
+*d) The game will begin with the player's turn to attack, and for each round, the player will have 3 missiles to fire on 
+random location of the grid, and vice versa for the opponent.
+*e) In the end, if the player manages to destroy all the opponent's ships before the opponent does, the player will win, else the player will lose. 
+*f) A pop-out message will appear to inform whether the player wins or loses, and give the player an option to play again.
 
 Brief description for the gameplay
 During the gameplay, a 10x10 grid will be displayed after all the position of the ships has been set by the player. The player would have to try and guess the ships' position of the opponent, firing 3 missiles every turn. Throughout this process, the player may miss the target or hit one spot of the targeted ship's position. This will be repeated until all of the ships are being destroyed on one side. 
