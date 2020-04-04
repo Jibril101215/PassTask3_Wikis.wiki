@@ -8,6 +8,7 @@ Game Title: Battelships Armada (https://www.kiloo.com/en/battleships-armada/)
 
 Team members: 
 # Jibril Saleem, 101215106 (Team Leader)
+!https://user-images.githubusercontent.com/62066493/78421239-b440d900-7688-11ea-8b9a-57f4a3adc54c.PNG(Jibril)!
 # Joanna Wong Wei Jen, 101216565 (Deputy Team Leader)
 # Simon Jingga anak Stephen Jenang, 101214970 (Member)
 
