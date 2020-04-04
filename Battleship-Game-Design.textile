@@ -7,14 +7,16 @@ Battleship Game Design
 Game Title: Battelships Armada (https://www.kiloo.com/en/battleships-armada/)
 
 Team members: 
-# Jibril Saleem, 101215106
-# Joanna Wong Wei Jen, 101216565
-# Simon Jingga anak Stephen Jenang, 101214970
+# Jibril Saleem, 101215106 (Team Leader)
+# Joanna Wong Wei Jen, 101216565 (Deputy Team Leader)
+# Simon Jingga anak Stephen Jenang, 101214970 (Member)
 
 *2. Overview of the Gameplay*
-* *Story:* The player battle against the enemy (computer) in destroying all opponent's ships with rockets. The player and enemy has to guess the opponent's ships coordinates as they cannot see the exact location of the opponent's ships. The first one to guess all the opponent's ships location correctly wins.
-* *Target Platform:* Web browser (PC).
-* *Visual Style:* Cartoonish and colourful.
+* *Story:* The player battle the enemy (computer) in destroying all opponent's ships with rockets. The player or enemy has to guess the opponent's ships coordinates as they cannot see the exact location of the opponent's ships. The first one to guess all the opponent's ships coordinates correctly wins.
+* *Genre:* Turn-based strategy
+* *Mode(s):* Single player
+* *Target Platform:* Web browser (PC)
+* *Visual Style:* Cartoonish and colourful
 * *Audio Style:* Loud, Ominous, Adrenaline rush
 
 *3. Game Screens and Flow*
@@ -111,3 +113,4 @@ Images
 * Pause Setting Image
 * Player's Turn Transition Image
 * Opponent's Turn Transition Image
+!file:///C:/Users/Asus/Desktop/Capture.PNG(Jibril)!
