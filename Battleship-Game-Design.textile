@@ -41,14 +41,11 @@ Screens:
 * Deploy Ships screen
   [[images/DeployShip.jpg]]
 * Gameplay (In-game screen)
-  [[images/Gameplay(1).jpg]]
-  [[images/Gameplay(2).jpg]]
-  [[images/Gameplay(3).jpg]]
+  [[images/Gameplay(1).jpg]]  [[images/Gameplay(2).jpg]]  [[images/Gameplay(3).jpg]]
 * Pause screen
   [[images/PauseScreen.jpg]]
 * Result screen
-  [[images/ResultScreen(1).jpg]]
-  [[images/ResultScreen(2).jpg]]
+  [[images/ResultScreen(1).jpg]]  [[images/ResultScreen(2).jpg]]
 * Loading screen
   [[images/LoadingScreen.jpg]]
 
