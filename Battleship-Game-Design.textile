@@ -16,7 +16,7 @@ Team members:
 
 
 *2. Overview of the Gameplay*
-* *Story:* The player battle the enemy (computer) in destroying all opponent's ships with rockets. The player or enemy has to guess the opponent's ships coordinates as they cannot see the exact location of the opponent's ships. The first one to guess all the opponent's ships coordinates correctly wins.
+* *Story:* Battleships Armada is a war-themed game in which the player try to guess the location of their opponent's warships and sink them with rockets. The player hides ships on a grid containing vertical and horizontal space coordinates. The player takes turn choosing coordinates on the opponent's grid in an attempt to identify a square that contains a ship. The first to correct guess all the location of their opponent's warships wins.
 * *Genre:* Turn-based strategy
 * *Mode(s):* Single player
 * *Target Platform:* Web browser (PC)
